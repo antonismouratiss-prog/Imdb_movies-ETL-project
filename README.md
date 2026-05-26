@@ -1,4 +1,4 @@
-# IMDB Movies ETL Pipeline
+# IMDB Movies ELT Pipeline
 
 End-to-end data pipeline built on **Databricks** using **Apache Spark** and the **Databricks Pipelines (DLT)** framework. The pipeline ingests a raw IMDB movies CSV file, applies multi-stage data cleaning and transformation, and produces a set of analytical Gold tables ready for dashboard consumption.
 
